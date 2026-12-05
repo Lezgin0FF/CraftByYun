@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "shop": {
+    "name": "Ваш магазин",
+    "tagline": "Электрические моноколёса",
+    "manager": "",
+    "currency": "₽",
+    "adminIds": [],
+    "draftMode": true
+  },
+  "products": [
+    { "id": "lynx-s", "brand": "Leaperkim", "model": "Lynx S", "price": "", "oldPrice": "", "status": "ask", "badge": "", "color": "indigo", "photos": ["img/lynx-s.webp"], "summary": "", "description": "", "hidden": false,
+      "specs": [["Мотор", ""], ["Батарея", ""], ["Макс. скорость", ""], ["Запас хода", ""], ["Вес", ""], ["Колесо", ""]] },
+    { "id": "aeon", "brand": "Nosfet", "model": "Aeon", "price": "", "oldPrice": "", "status": "ask", "badge": "", "color": "gold", "photos": ["img/aeon.webp"], "summary": "", "description": "", "hidden": false,
+      "specs": [["Мотор", ""], ["Батарея", ""], ["Макс. скорость", ""], ["Запас хода", ""], ["Вес", ""], ["Колесо", ""]] },
+    { "id": "aero", "brand": "Nosfet", "model": "Aero", "price": "", "oldPrice": "", "status": "ask", "badge": "", "color": "maroon", "photos": ["img/aero.webp"], "summary": "", "description": "", "hidden": false,
+      "specs": [["Мотор", ""], ["Батарея", ""], ["Макс. скорость", ""], ["Запас хода", ""], ["Вес", ""], ["Колесо", ""]] },
+    { "id": "xeno", "brand": "Nosfet", "model": "Xeno", "price": "", "oldPrice": "", "status": "ask", "badge": "", "color": "plum", "photos": ["img/xeno.webp"], "summary": "", "description": "", "hidden": false,
+      "specs": [["Мотор", ""], ["Батарея", ""], ["Макс. скорость", ""], ["Запас хода", ""], ["Вес", ""], ["Колесо", ""]] },
+    { "id": "apex", "brand": "Nosfet", "model": "Apex", "price": "", "oldPrice": "", "status": "ask", "badge": "", "color": "indigo", "photos": ["img/apex.webp"], "summary": "", "description": "", "hidden": false,
+      "specs": [["Мотор", ""], ["Батарея", ""], ["Макс. скорость", ""], ["Запас хода", ""], ["Вес", ""], ["Колесо", ""]] },
+    { "id": "patton-s", "brand": "Leaperkim", "model": "Patton S", "price": "", "oldPrice": "", "status": "ask", "badge": "", "color": "gold", "photos": ["img/patton-s.webp"], "summary": "", "description": "", "hidden": false,
+      "specs": [["Мотор", ""], ["Батарея", ""], ["Макс. скорость", ""], ["Запас хода", ""], ["Вес", ""], ["Колесо", ""]] },
+    { "id": "sherman-p", "brand": "Leaperkim", "model": "Sherman P", "price": "", "oldPrice": "", "status": "ask", "badge": "", "color": "maroon", "photos": ["img/sherman-p.webp"], "summary": "", "description": "", "hidden": false,
+      "specs": [["Мотор", ""], ["Батарея", ""], ["Макс. скорость", ""], ["Запас хода", ""], ["Вес", ""], ["Колесо", ""]] }
+  ],
+  "info": [
+    { "title": "Доставка", "text": "" },
+    { "title": "Оплата", "text": "" },
+    { "title": "Гарантия и сервис", "text": "" },
+    { "title": "Контакты", "text": "" }
+  ]
+}
